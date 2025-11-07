@@ -1,0 +1,10 @@
+package methodsandconstructor;
+
+public class CopyConstructor {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
